@@ -1,6 +1,6 @@
 # Suraj Patil
 
-### Business Analyst — clear requirements, traceable decisions, measurable outcomes.
+### Business Analyst : clear requirements, traceable decisions, measurable outcomes.
 
 I turn messy business problems into requirements a delivery team can build, test and ship with confidence: stakeholder elicitation, BRD/FRD documentation, user stories with acceptance criteria, as-is / to-be process mapping, and UAT coordination through go-live.
 
@@ -10,11 +10,11 @@ I turn messy business problems into requirements a delivery team can build, test
 
 ## What I do
 
-- **Requirement gathering** — stakeholder interviews, elicitation, gap analysis
-- **Documentation** — BRD, FRD, user stories, acceptance criteria, traceability
-- **Process mapping** — as-is / to-be flows, business rules, edge cases
-- **Delivery support** — Agile / Scrum, Jira, Confluence, UAT and defect tracking
-- **Data and dashboards** — SQL, Excel, Power BI, Tableau
+- **Requirement gathering** : stakeholder interviews, elicitation, gap analysis
+- **Documentation** : BRD, FRD, user stories, acceptance criteria, traceability
+- **Process mapping** : as-is / to-be flows, business rules, edge cases
+- **Delivery support** : Agile / Scrum, Jira, Confluence, UAT and defect tracking
+- **Data and dashboards** : SQL, Excel, Power BI, Tableau
 
 ## Featured work
 
