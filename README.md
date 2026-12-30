@@ -1,10 +1,8 @@
 <div align="center">
 
-# BLACKOUT
-
 ## Suraj Patil
 
-### Business Analyst — clear requirements, traceable decisions, measurable outcomes.
+### Business Analyst - clear requirements, traceable decisions, measurable outcomes.
 
 [![Business Analyst](https://img.shields.io/badge/Business%20Analyst-000000?style=flat-square)](https://github.com/prism-blackout)
 [![SQL](https://img.shields.io/badge/SQL-111111?style=flat-square)](https://github.com/prism-blackout)
